@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090d18">
+<meta name="description" content="NEXUS AI — مساحة عمل عربية لتنظيم الأفكار والمهام والمشاريع.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<title>NEXUS AI | مساحة العمل الذكية</title>
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+  <a class="brand" href="#"><span class="brand-mark">N</span><span><b>NEXUS</b><small>AI WORKSPACE</small></span></a>
+  <div class="side-label">مساحة العمل</div>
+  <nav>
+    <button class="nav-item active" data-view="home">⌂ <span>الرئيسية</span></button>
+    <button class="nav-item" data-view="chat">◉ <span>المحادثة</span></button>
+    <button class="nav-item" data-view="tasks">✓ <span>المهام</span></button>
+    <button class="nav-item" data-view="projects">▦ <span>المشاريع</span></button>
+    <button class="nav-item" data-view="notes">✎ <span>الملاحظات</span></button>
+  </nav>
+  <div class="side-bottom"><div class="status-dot"></div><span>مساحة محلية على جهازك</span></div>
+</aside>
+<main class="main">
+<header class="topbar"><div><div class="eyebrow">NEXUS PERSONAL SYSTEM</div><h1 id="page-title">لوحة التحكم</h1></div><button id="install-btn" class="install-btn" hidden>＋ تثبيت التطبيق</button></header>
+<section id="view-home" class="view">
+  <div class="welcome panel"><div><div class="eyebrow">مرحباً بك في مساحتك</div><h2>حوّل أفكارك إلى إنجازات.</h2><p>نظّم يومك، تابع مشاريعك، واحتفظ بأفكارك في مكان واحد.</p><button class="primary" data-go="chat">ابدأ محادثة <span>←</span></button></div><div class="orb"><span>N</span></div></div>
+  <div class="stats"><article class="stat panel"><span>المهام النشطة</span><strong id="stat-tasks">0</strong><small>بانتظار الإنجاز</small></article><article class="stat panel"><span>المهام المكتملة</span><strong id="stat-done">0</strong><small>إنجازاتك المسجلة</small></article><article class="stat panel"><span>المشاريع</span><strong id="stat-projects">0</strong><small>مساحات العمل</small></article></div>
+  <div class="section-head"><div><div class="eyebrow">YOUR FOCUS</div><h2>نظرة سريعة</h2></div><button class="ghost" data-go="tasks">كل المهام ←</button></div>
+  <div id="home-tasks" class="task-list panel empty">لا توجد مهام بعد. أضف أول مهمة لتبدأ.</div>
+  <div class="privacy-note">🔒 بياناتك محفوظة محلياً في متصفح هذا الجهاز. لا يتم إرسالها إلى خادم.</div>
+</section>
+<section id="view-chat" class="view" hidden>
+  <div class="chat-layout panel"><div class="chat-head"><div class="assistant-avatar">N</div><div><b>NEXUS Assistant</b><small>مساعد مساحة العمل · وضع محلي تجريبي</small></div><span class="online">● محلي</span></div>
+  <div id="chat-messages" class="messages"><div class="message bot">أهلاً بك! أنا مساعد NEXUS داخل هذه النسخة. أستطيع مساعدتك في تنظيم المهام والأفكار، لكنني لا أتصل حالياً بنموذج ذكاء اصطناعي خارجي.</div></div>
+  <form id="chat-form" class="chat-form"><input id="chat-input" autocomplete="off" placeholder="اكتب فكرتك أو ما تريد تنظيمه..." required><button class="primary" type="submit">إرسال</button></form></div>
+</section>
+<section id="view-tasks" class="view" hidden>
+  <div class="section-head"><div><div class="eyebrow">PLAN & EXECUTE</div><h2>قائمة المهام</h2></div></div>
+  <form id="task-form" class="add-form panel"><input id="task-input" placeholder="ما المهمة التي تريد إنجازها؟" required><select id="task-priority"><option value="عادية">أولوية عادية</option><option value="مهمة">مهمة</option><option value="عاجلة">عاجلة</option></select><button class="primary">إضافة مهمة</button></form>
+  <div id="tasks-list" class="task-list panel empty">لا توجد مهام مسجلة.</div>
+</section>
+<section id="view-projects" class="view" hidden>
+  <div class="section-head"><div><div class="eyebrow">BUILD SOMETHING</div><h2>مشاريعي</h2></div></div>
+  <form id="project-form" class="add-form panel"><input id="project-input" placeholder="اسم المشروع الجديد..." required><button class="primary">إنشاء مشروع</button></form>
+  <div id="projects-list" class="project-grid"></div>
+</section>
+<section id="view-notes" class="view" hidden>
+  <div class="section-head"><div><div class="eyebrow">THINK & CAPTURE</div><h2>دفتر الملاحظات</h2></div></div>
+  <form id="note-form" class="note-editor panel"><input id="note-title" placeholder="عنوان الملاحظة" required><textarea id="note-body" rows="5" placeholder="اكتب فكرتك هنا..." required></textarea><button class="primary">حفظ الملاحظة</button></form>
+  <div id="notes-list" class="notes-grid"></div>
+</section>
+<footer> NEXUS AI <span>نسخة أولية · البيانات محلية</span><button id="export-btn" class="text-button">تصدير نسخة احتياطية</button><label class="text-button import-label">استيراد نسخة<input id="import-file" type="file" accept="application/json" hidden></label></footer>
+</main></div>
+<script src="app.js"></script>
+</body></html>
