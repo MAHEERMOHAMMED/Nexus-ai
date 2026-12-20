@@ -2,58 +2,108 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#090d18">
-<meta name="description" content="NEXUS AI — مساحة عمل عربية لتنظيم الأفكار والمهام والمشاريع.">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="styles.css?v=3">
-<title>NEXUS AI | مساحة العمل الذكية</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1020">
+<meta name="description" content="NEXUS AI — مساحة عمل عربية للمهام والمشاريع والملاحظات.">
+<meta name="robots" content="index,follow">
+<title>NEXUS AI — مساحة عملك الذكية</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%237c8cff'/%3E%3Ctext x='50' y='68' font-size='65' text-anchor='middle' fill='%230b1020'%3EN%3C/text%3E%3C/svg%3E">
+<style>
+:root{color-scheme:dark;--bg:#0b1020;--panel:#141d31;--panel2:#192641;--line:#2a3854;--muted:#a4b1c8;--text:#f1f5ff;--accent:#8c9cff;--cyan:#57ddd1;--danger:#ff8c9b}
+*{box-sizing:border-box}html{min-height:100%;background:var(--bg)}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 80% -15%,#273768 0,transparent 42%),var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif}
+button,input,textarea,select{font:inherit}button{cursor:pointer}.app{max-width:1180px;margin:auto;padding:20px;display:grid;grid-template-columns:230px minmax(0,1fr);gap:20px;min-height:100vh}
+aside{background:#0f1728;border:1px solid var(--line);border-radius:20px;padding:20px;display:flex;flex-direction:column;min-height:calc(100vh - 40px)}
+.brand{display:flex;align-items:center;gap:12px;margin-bottom:35px}.logo{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent),var(--cyan));color:#091020;font-size:25px;font-weight:900}.brand strong{display:block;letter-spacing:2px}.brand small{color:var(--muted);font-size:10px;letter-spacing:1.5px}
+.navtitle,.eyebrow{font-size:10px;letter-spacing:1.5px;color:#91a5cb}.navtitle{margin:0 8px 12px}
+nav{display:grid;gap:7px}.nav{border:1px solid transparent;background:transparent;color:#bdc9df;text-align:right;border-radius:11px;padding:12px;display:flex;gap:12px;align-items:center}.nav.active,.nav:hover{background:#202d4a;border-color:#35476a;color:white}.nav i{font-style:normal;width:20px;text-align:center;color:var(--cyan)}
+.asidefoot{margin-top:auto;padding:14px 6px 0;color:var(--muted);font-size:11px;line-height:1.8}
+main{min-width:0;padding:10px 0 28px}.top{display:flex;justify-content:space-between;align-items:center;margin:5px 0 22px;gap:10px}.top h1{font-size:25px;margin:5px 0}.top p{margin:0;color:var(--muted);font-size:12px}
+.panel{background:linear-gradient(145deg,#17233a,#121b2d);border:1px solid var(--line);border-radius:18px;padding:20px}
+.hero{min-height:220px;display:flex;align-items:center;justify-content:space-between;gap:20px;overflow:hidden}.hero h2{font-size:clamp(23px,4vw,36px);margin:10px 0}.hero p{color:var(--muted);line-height:1.8;margin:0 0 18px}.orb{width:130px;height:130px;flex:none;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 32% 28%,#d0d7ff,#6878dc 48%,#17284b 75%);font-size:54px;font-weight:900;box-shadow:0 0 60px #768aff44}
+.primary{background:linear-gradient(110deg,#94a2ff,#5bd9d0);color:#081322;border:0;border-radius:11px;padding:11px 16px;font-weight:750}.secondary{background:#243451;border:1px solid #3b4e70;color:var(--text);border-radius:10px;padding:10px 14px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:15px 0 25px}.stat span,.stat small{display:block;color:var(--muted);font-size:12px}.stat strong{display:block;font-size:29px;margin:8px 0 3px}
+.sectionhead{display:flex;justify-content:space-between;align-items:center;margin:22px 0 12px}.sectionhead h2{font-size:19px;margin:4px 0}
+.view[hidden]{display:none!important}.empty{text-align:center;color:var(--muted);padding:22px}
+input,textarea,select{background:#0d1627;border:1px solid #35435e;border-radius:10px;padding:12px;color:var(--text);min-width:0;width:100%;outline:none}input:focus,textarea:focus,select:focus{border-color:var(--accent)}
+.formrow{display:flex;gap:9px;margin-bottom:15px}.formrow input{flex:1}.formrow select{width:145px}
+.task{display:flex;align-items:center;gap:10px;padding:12px 3px;border-bottom:1px solid #2a3850}.task:last-child{border:0}.task input{width:18px;height:18px;accent-color:var(--cyan)}.task .name{flex:1;overflow-wrap:anywhere}.task.done .name{text-decoration:line-through;color:#8794aa}.tag{font-size:10px;padding:4px 8px;border-radius:20px;background:#2a3858;color:#c4d0ff}.del{background:transparent;border:0;color:var(--danger);font-size:20px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}.card{background:#152139;border:1px solid var(--line);border-radius:15px;padding:16px;overflow-wrap:anywhere}.card h3{margin:0 0 8px;font-size:16px}.card p{color:var(--muted);font-size:13px;line-height:1.7;white-space:pre-wrap}.card button{margin-top:8px}
+.chat{display:flex;flex-direction:column;min-height:460px}.chatlog{flex:1;min-height:300px;max-height:55vh;overflow:auto;display:flex;flex-direction:column;gap:10px;padding:12px 0}.bubble{max-width:85%;padding:11px 14px;border-radius:14px;line-height:1.8;font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere}.bubble.bot{align-self:flex-start;background:#22314e}.bubble.user{align-self:flex-end;background:#394a7a}.chatform{display:flex;gap:8px}
+.noteform{display:grid;gap:10px;margin-bottom:15px}.noteform textarea{resize:vertical}
+.foot{display:flex;gap:15px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--line);margin-top:30px;padding-top:16px;color:var(--muted);font-size:11px}.linkbtn{border:0;background:none;color:#aebcff;padding:0}
+#notice{position:fixed;bottom:16px;left:16px;right:16px;max-width:440px;margin:auto;background:#263b5b;border:1px solid #59709a;color:white;border-radius:12px;padding:12px 16px;display:none;z-index:5}
+@media(max-width:760px){.app{display:block;padding:12px}.app aside{min-height:0;padding:12px;margin-bottom:14px}.brand{margin:0 3px 12px}.navtitle,.asidefoot{display:none}nav{display:flex;overflow-x:auto;gap:5px}.nav{white-space:nowrap;padding:9px 11px}.top{margin:14px 2px 18px}.hero{padding:19px}.orb{width:88px;height:88px;font-size:36px}.panel{padding:15px}.stats{gap:7px}.stat{padding:12px}.stat strong{font-size:23px}.stat span,.stat small{font-size:10px}.formrow{flex-wrap:wrap}.formrow input{flex-basis:100%}.formrow select{flex:1}.chatform{flex-wrap:wrap}.chatform input{flex:1 1 100%}.bubble{max-width:96%}}
+@media(max-width:390px){.orb{display:none}.stats{grid-template-columns:1fr 1fr}.stats .stat:last-child{grid-column:1/-1}}
+</style>
 </head>
 <body>
-<div class="shell">
-<aside class="sidebar">
-  <a class="brand" href="#"><span class="brand-mark">N</span><span><b>NEXUS</b><small>AI WORKSPACE</small></span></a>
-  <div class="side-label">مساحة العمل</div>
-  <nav>
-    <button class="nav-item active" data-view="home">⌂ <span>الرئيسية</span></button>
-    <button class="nav-item" data-view="chat">◉ <span>المحادثة</span></button>
-    <button class="nav-item" data-view="tasks">✓ <span>المهام</span></button>
-    <button class="nav-item" data-view="projects">▦ <span>المشاريع</span></button>
-    <button class="nav-item" data-view="notes">✎ <span>الملاحظات</span></button>
-  </nav>
-  <div class="side-bottom"><div class="status-dot"></div><span>مساحة محلية على جهازك</span></div>
+<div class="app">
+<aside>
+ <div class="brand"><div class="logo">N</div><div><strong>NEXUS AI</strong><small>مساحة عملك الشخصية</small></div></div>
+ <div class="navtitle">القائمة الرئيسية</div>
+ <nav>
+  <button class="nav active" data-view="home"><i>⌂</i>الرئيسية</button>
+  <button class="nav" data-view="chat"><i>✦</i>المحادثة</button>
+  <button class="nav" data-view="tasks"><i>✓</i>المهام</button>
+  <button class="nav" data-view="projects"><i>▦</i>المشاريع</button>
+  <button class="nav" data-view="notes"><i>✎</i>الملاحظات</button>
+ </nav>
+ <div class="asidefoot">● بياناتك محفوظة محلياً على هذا الجهاز.<br>هذه النسخة لا تحتاج إلى Node.js أو خادم خلفي.</div>
 </aside>
-<main class="main">
-<header class="topbar"><div><div class="eyebrow">NEXUS PERSONAL SYSTEM</div><h1 id="page-title">لوحة التحكم</h1></div><button id="install-btn" class="install-btn" hidden>＋ تثبيت التطبيق</button></header>
-<section id="view-home" class="view">
-  <div class="welcome panel"><div><div class="eyebrow">مرحباً بك في مساحتك</div><h2>حوّل أفكارك إلى إنجازات.</h2><p>نظّم يومك، تابع مشاريعك، واحتفظ بأفكارك في مكان واحد.</p><button class="primary" data-go="chat">ابدأ محادثة <span>←</span></button></div><div class="orb"><span>N</span></div></div>
-  <div class="stats"><article class="stat panel"><span>المهام النشطة</span><strong id="stat-tasks">0</strong><small>بانتظار الإنجاز</small></article><article class="stat panel"><span>المهام المكتملة</span><strong id="stat-done">0</strong><small>إنجازاتك المسجلة</small></article><article class="stat panel"><span>المشاريع</span><strong id="stat-projects">0</strong><small>مساحات العمل</small></article></div>
-  <div class="section-head"><div><div class="eyebrow">YOUR FOCUS</div><h2>نظرة سريعة</h2></div><button class="ghost" data-go="tasks">كل المهام ←</button></div>
-  <div id="home-tasks" class="task-list panel empty">لا توجد مهام بعد. أضف أول مهمة لتبدأ.</div>
-  <div class="privacy-note">🔒 بياناتك محفوظة محلياً في متصفح هذا الجهاز. لا يتم إرسالها إلى خادم.</div>
-</section>
-<section id="view-chat" class="view" hidden>
-  <div class="chat-layout panel"><div class="chat-head"><div class="assistant-avatar">N</div><div><b>NEXUS Assistant</b><small>مساعد مساحة العمل · وضع محلي تجريبي</small></div><span class="online">● محلي</span></div>
-  <div id="chat-messages" class="messages"><div class="message bot">أهلاً بك! أنا مساعد NEXUS داخل هذه النسخة. أستطيع مساعدتك في تنظيم المهام والأفكار، لكنني لا أتصل حالياً بنموذج ذكاء اصطناعي خارجي.</div></div>
-  <form id="chat-form" class="chat-form"><input id="chat-input" autocomplete="off" placeholder="اكتب فكرتك أو ما تريد تنظيمه..." required><button class="primary" type="submit">إرسال</button></form></div>
-</section>
-<section id="view-tasks" class="view" hidden>
-  <div class="section-head"><div><div class="eyebrow">PLAN & EXECUTE</div><h2>قائمة المهام</h2></div></div>
-  <form id="task-form" class="add-form panel"><input id="task-input" placeholder="ما المهمة التي تريد إنجازها؟" required><select id="task-priority"><option value="عادية">أولوية عادية</option><option value="مهمة">مهمة</option><option value="عاجلة">عاجلة</option></select><button class="primary">إضافة مهمة</button></form>
-  <div id="tasks-list" class="task-list panel empty">لا توجد مهام مسجلة.</div>
-</section>
-<section id="view-projects" class="view" hidden>
-  <div class="section-head"><div><div class="eyebrow">BUILD SOMETHING</div><h2>مشاريعي</h2></div></div>
-  <form id="project-form" class="add-form panel"><input id="project-input" placeholder="اسم المشروع الجديد..." required><button class="primary">إنشاء مشروع</button></form>
-  <div id="projects-list" class="project-grid"></div>
-</section>
-<section id="view-notes" class="view" hidden>
-  <div class="section-head"><div><div class="eyebrow">THINK & CAPTURE</div><h2>دفتر الملاحظات</h2></div></div>
-  <form id="note-form" class="note-editor panel"><input id="note-title" placeholder="عنوان الملاحظة" required><textarea id="note-body" rows="5" placeholder="اكتب فكرتك هنا..." required></textarea><button class="primary">حفظ الملاحظة</button></form>
-  <div id="notes-list" class="notes-grid"></div>
-</section>
-<footer> NEXUS AI <span>نسخة أولية · البيانات محلية</span><button id="export-btn" class="text-button">تصدير نسخة احتياطية</button><label class="text-button import-label">استيراد نسخة<input id="import-file" type="file" accept="application/json" hidden></label></footer>
-</main></div>
-<script src="app.js?v=3"></script>
-</body></html>
+<main>
+ <header class="top"><div><div class="eyebrow">NEXUS PERSONAL WORKSPACE</div><h1 id="page-title">لوحة التحكم</h1><p>نظّم أفكارك وخططك من مكان واحد.</p></div><button id="export" class="secondary">نسخة احتياطية</button></header>
+ <section id="view-home" class="view">
+  <div class="panel hero"><div><div class="eyebrow">مرحباً بك في NEXUS</div><h2>حوّل أفكارك إلى إنجازات.</h2><p>مساحة عربية بسيطة لإدارة مهامك ومشاريعك وملاحظاتك.</p><button class="primary" data-go="tasks">أضف أول مهمة ←</button></div><div class="orb">N</div></div>
+  <div class="stats"><article class="panel stat"><span>المهام النشطة</span><strong id="active-count">0</strong><small>بانتظار الإنجاز</small></article><article class="panel stat"><span>المهام المكتملة</span><strong id="done-count">0</strong><small>إنجازاتك</small></article><article class="panel stat"><span>المشاريع</span><strong id="project-count">0</strong><small>مساحات العمل</small></article></div>
+  <div class="sectionhead"><h2>مهامك القادمة</h2><button class="linkbtn" data-go="tasks">عرض الكل ←</button></div><div id="home-tasks" class="panel empty">لا توجد مهام بعد.</div>
+ </section>
+ <section id="view-chat" class="view" hidden><div class="panel chat"><div><b>✦ مساعد NEXUS</b><p style="color:var(--muted);font-size:12px">مساعد محلي لتنظيم مساحة عملك، وليس نموذج ذكاء اصطناعي متصلاً بالإنترنت.</p></div><div id="chatlog" class="chatlog"><div class="bubble bot">أهلاً بك! أستطيع إرشادك إلى تنظيم المهام والمشاريع والملاحظات. كيف أساعدك؟</div></div><form id="chatform" class="chatform"><input id="chatinput" placeholder="اكتب رسالتك..." autocomplete="off" required><button class="primary">إرسال</button></form></div></section>
+ <section id="view-tasks" class="view" hidden><div class="sectionhead"><h2>إدارة المهام</h2></div><form id="taskform" class="formrow"><input id="taskinput" placeholder="اكتب المهمة الجديدة..." required><select id="priority"><option>عادية</option><option>مهمة</option><option>عاجلة</option></select><button class="primary">إضافة</button></form><div id="tasklist" class="panel empty">لا توجد مهام.</div></section>
+ <section id="view-projects" class="view" hidden><div class="sectionhead"><h2>مشاريعي</h2></div><form id="projectform" class="formrow"><input id="projectinput" placeholder="اسم المشروع..." required><button class="primary">إنشاء مشروع</button></form><div id="projectlist" class="cards"></div></section>
+ <section id="view-notes" class="view" hidden><div class="sectionhead"><h2>دفتر الملاحظات</h2></div><form id="noteform" class="noteform"><input id="notetitle" placeholder="عنوان الملاحظة" required><textarea id="notebody" rows="4" placeholder="اكتب ملاحظتك..." required></textarea><button class="primary">حفظ الملاحظة</button></form><div id="notelist" class="cards"></div></section>
+ <footer class="foot"><span>NEXUS AI · إصدار مستقل</span><button id="importbutton" class="linkbtn">استيراد نسخة احتياطية</button><input id="importfile" type="file" accept="application/json" hidden><span>التخزين محلي على جهازك</span></footer>
+</main>
+</div>
+<div id="notice" role="status" aria-live="polite"></div>
+<script>
+(function(){
+'use strict';
+const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
+const KEY='nexus-ai-standalone-v4';
+let state={tasks:[],projects:[],notes:[]};
+const notify=m=>{const n=$('#notice');n.textContent=m;n.style.display='block';clearTimeout(notify.t);notify.t=setTimeout(()=>n.style.display='none',2800)};
+try{const raw=localStorage.getItem(KEY);if(raw){const p=JSON.parse(raw);state={tasks:Array.isArray(p.tasks)?p.tasks:[],projects:Array.isArray(p.projects)?p.projects:[],notes:Array.isArray(p.notes)?p.notes:[]}}}catch(e){console.warn('NEXUS storage:',e)}
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+function persist(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){notify('تعذر الحفظ في مساحة المتصفح. صدّر نسخة احتياطية.')}render()}
+function go(v){$$('.view').forEach(x=>x.hidden=x.id!=='view-'+v);$$('.nav').forEach(x=>x.classList.toggle('active',x.dataset.view===v));$('#page-title').textContent=({home:'لوحة التحكم',chat:'المحادثة',tasks:'المهام',projects:'المشاريع',notes:'الملاحظات'})[v]||'لوحة التحكم'}
+$$('[data-view]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.view)));
+$$('[data-go]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.go)));
+function taskHTML(items){if(!items.length)return '<div class="empty">لا توجد مهام حالياً.</div>';return items.map(t=>'<div class="task"><input type="checkbox" data-check="'+esc(t.id)+'" '+(t.done?'checked':'')+'><span class="name">'+esc(t.title)+'</span><span class="tag">'+esc(t.priority||'عادية')+'</span><button class="del" data-remove-task="'+esc(t.id)+'" aria-label="حذف">×</button></div>').join('')}
+function render(){
+const active=state.tasks.filter(t=>!t.done),done=state.tasks.filter(t=>t.done);
+$('#active-count').textContent=active.length;$('#done-count').textContent=done.length;$('#project-count').textContent=state.projects.length;
+$('#home-tasks').innerHTML=taskHTML(active.slice(0,5));$('#tasklist').innerHTML=taskHTML(state.tasks);
+$$('[data-check]').forEach(x=>x.addEventListener('change',()=>{const t=state.tasks.find(t=>String(t.id)===x.dataset.check);if(t)t.done=x.checked;persist()}));
+$$('[data-remove-task]').forEach(x=>x.addEventListener('click',()=>{state.tasks=state.tasks.filter(t=>String(t.id)!==x.dataset.removeTask);persist()}));
+$('#projectlist').innerHTML=state.projects.length?state.projects.map(p=>'<article class="card"><div class="eyebrow">PROJECT</div><h3>'+esc(p.title)+'</h3><p>مشروع محفوظ في مساحة عملك.</p><button class="del" data-remove-project="'+esc(p.id)+'">حذف المشروع</button></article>').join(''):'<div class="panel empty">لم تنشئ مشاريع بعد.</div>';
+$$('[data-remove-project]').forEach(x=>x.addEventListener('click',()=>{state.projects=state.projects.filter(p=>String(p.id)!==x.dataset.removeProject);persist()}));
+$('#notelist').innerHTML=state.notes.length?state.notes.map(n=>'<article class="card"><h3>'+esc(n.title)+'</h3><p>'+esc(n.body)+'</p><button class="del" data-remove-note="'+esc(n.id)+'">حذف الملاحظة</button></article>').join(''):'<div class="panel empty">لا توجد ملاحظات محفوظة.</div>';
+$$('[data-remove-note]').forEach(x=>x.addEventListener('click',()=>{state.notes=state.notes.filter(n=>String(n.id)!==x.dataset.removeNote);persist()}));
+}
+$('#taskform').addEventListener('submit',e=>{e.preventDefault();const title=$('#taskinput').value.trim();if(!title)return;state.tasks.unshift({id:uid(),title,priority:$('#priority').value,done:false});e.target.reset();persist();notify('تمت إضافة المهمة')});
+$('#projectform').addEventListener('submit',e=>{e.preventDefault();const title=$('#projectinput').value.trim();if(!title)return;state.projects.unshift({id:uid(),title});e.target.reset();persist();notify('تم إنشاء المشروع')});
+$('#noteform').addEventListener('submit',e=>{e.preventDefault();const title=$('#notetitle').value.trim(),body=$('#notebody').value.trim();if(!title||!body)return;state.notes.unshift({id:uid(),title,body});e.target.reset();persist();notify('تم حفظ الملاحظة')});
+function message(text,who){const el=document.createElement('div');el.className='bubble '+who;el.textContent=text;$('#chatlog').append(el);$('#chatlog').scrollTop=$('#chatlog').scrollHeight}
+function reply(q){if(/مرحبا|السلام|أهلا|اهلا/.test(q))return'أهلاً بك! أخبرني بما تريد تنظيمه اليوم.';if(/مهمة|مهام/.test(q))return'يمكنك فتح قسم المهام وإضافة مهمة وتحديد أولويتها ومتابعة إنجازها.';if(/مشروع/.test(q))return'افتح قسم المشاريع لإنشاء مشروع جديد والاحتفاظ به على جهازك.';if(/ملاحظة|فكرة/.test(q))return'احفظ فكرتك في دفتر الملاحظات لتبقى متاحة على هذا الجهاز.';if(/مليون|مال|ربح/.test(q))return'أستطيع مساعدتك في تخطيط مشروع أو خدمة قابلة للبيع، لكن لا توجد طريقة مضمونة للثراء السريع. ابدأ بتحديد مهارة ومشكلة حقيقية وعميل محتمل.';return'وصلت رسالتك. هذه النسخة مستقلة وتعمل محلياً، وردود المحادثة فيها إرشادية وليست مولّدة بنموذج ذكاء اصطناعي متصل.'}
+$('#chatform').addEventListener('submit',e=>{e.preventDefault();const q=$('#chatinput').value.trim();if(!q)return;message(q,'user');$('#chatinput').value='';message(reply(q),'bot')});
+function exportData(){const blob=new Blob([JSON.stringify(state,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='nexus-ai-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+$('#export').addEventListener('click',exportData);
+$('#importbutton').addEventListener('click',()=>$('#importfile').click());
+$('#importfile').addEventListener('change',async e=>{const f=e.target.files&&e.target.files[0];if(!f)return;try{const p=JSON.parse(await f.text());if(!Array.isArray(p.tasks)||!Array.isArray(p.projects)||!Array.isArray(p.notes))throw Error('invalid');state={tasks:p.tasks,projects:p.projects,notes:p.notes};persist();notify('تم استيراد النسخة')}catch(_){notify('ملف النسخة الاحتياطية غير صالح')}e.target.value=''});
+render();
+try{if('serviceWorker'in navigator){navigator.serviceWorker.getRegistrations().then(rs=>rs.forEach(r=>r.unregister())).catch(()=>{});if('caches'in window)caches.keys().then(keys=>keys.filter(k=>k.startsWith('nexus-ai-')).forEach(k=>caches.delete(k))).catch(()=>{})}}catch(e){}
+})();
+</script>
+</body>
+</html>
